@@ -60,11 +60,14 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| 🎬 **[CineNova](https://github.com/scaaa747-prog/CineNova)** | Material 3 movie & TV streaming app UI with zero auth and full CI/CD pipeline | `Jetpack Compose` `Material 3` `CI/CD` |
-| 🎙️ **[SiriAutonomousAssistant](https://github.com/scaaa747-prog/SiriAutonomousAssistant)** | Offline Siri-like autonomous Android voice assistant | `Kotlin` `Jetpack Compose` `Offline AI` |
+| 🎬 **[cinenova-android](https://github.com/scaaa747-prog/cinenova-android)** | Material 3 movie & TV streaming app UI with zero auth and full CI/CD pipeline | `Jetpack Compose` `Material 3` `CI/CD` |
+| 🎵 **[bttune-android](https://github.com/scaaa747-prog/bttune-android)** | High-performance YouTube Music streaming client with Material 3 & sync lyrics | `Kotlin` `Jetpack Compose` `ExoPlayer` |
+| 🎙️ **[siri-autonomous-assistant](https://github.com/scaaa747-prog/siri-autonomous-assistant)** | Offline Siri-like autonomous Android voice assistant | `Kotlin` `Jetpack Compose` `Offline AI` |
 | 🍿 **[ofc-movies-android](https://github.com/scaaa747-prog/ofc-movies-android)** | Netflix/Prime-style Android media streaming client | `Android` `Compose` `ExoPlayer` |
-| 🎯 **[Tracky](https://github.com/scaaa747-prog/Tracky)** | Modern goals, targets, and productivity tracking Android app | `Kotlin` `M3` `Architecture Components` |
-| 📦 **[CRISBOX](https://github.com/scaaa747-prog/CRISBOX)** | Movie streaming app with GitHub Actions automated APK builds | `Android` `GitHub Actions` `CI/CD` |
+| 🎧 **[mus-flutter-player](https://github.com/scaaa747-prog/mus-flutter-player)** | Modern music player app with dark aesthetic and glassmorphism UI | `Flutter` `Dart` `Material 3` |
+| 🎯 **[tracky-goals-android](https://github.com/scaaa747-prog/tracky-goals-android)** | Goals, targets, and productivity tracking Android app | `Java` `Android` `Architecture` |
+| 📦 **[crisbox-android](https://github.com/scaaa747-prog/crisbox-android)** | Movie streaming app with GitHub Actions automated APK builds | `Android` `GitHub Actions` `CI/CD` |
+| 🌐 **[stream-web-player](https://github.com/scaaa747-prog/stream-web-player)** | Interactive web movie & video streaming frontend | `Python` `JavaScript` `Vercel` |
 | 💬 **[github-local-ai-chat](https://github.com/scaaa747-prog/github-local-ai-chat)** | Run local AI models directly inside GitHub Actions with an interactive web UI | `Python` `GitHub Actions` `AI` |
 
 ---
